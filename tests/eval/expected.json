@@ -1,0 +1,112 @@
+{
+ "frozen": "2026-12-08",
+ "source": "11 public reels, not included (they belong to their creators)",
+ "reels": {
+  "r001": [
+   [
+    "blender skills",
+    "blender-skills",
+    "blender"
+   ]
+  ],
+  "r003": [
+   [
+    "openverse"
+   ]
+  ],
+  "r004": [
+   [
+    "remotion"
+   ],
+   [
+    "hyperframes"
+   ],
+   [
+    "ffmpeg"
+   ],
+   [
+    "whisper"
+   ],
+   [
+    "yt-dlp",
+    "ytdlp"
+   ]
+  ],
+  "r005": [
+   [
+    "motionsites",
+    "motion sites"
+   ]
+  ],
+  "r006": [
+   [
+    "motionforge",
+    "motion forge"
+   ]
+  ],
+  "r008": [
+   [
+    "netflix tech blog",
+    "netflix technology blog"
+   ],
+   [
+    "anthropic engineering"
+   ],
+   [
+    "openai engineering"
+   ],
+   [
+    "engineering at meta",
+    "meta engineering"
+   ],
+   [
+    "chaos monkey"
+   ]
+  ],
+  "r014": [
+   [
+    "firecrawl"
+   ]
+  ],
+  "r015": [
+   [
+    "emil",
+    "emilkowalski"
+   ],
+   [
+    "impeccable"
+   ],
+   [
+    "figma mcp",
+    "figma"
+   ],
+   [
+    "playwright"
+   ]
+  ],
+  "r017": [
+   [
+    "cicada"
+   ]
+  ],
+  "r018": [
+   [
+    "nano-1",
+    "nano 1",
+    "nano1",
+    "ocria",
+    "liteparse"
+   ]
+  ],
+  "r020": [
+   [
+    "obsidian"
+   ],
+   [
+    "llm wiki",
+    "llm-wiki",
+    "karpathy"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,8 @@
+requests
+yt-dlp
+gallery-dl
+rapidocr-onnxruntime
+onnxruntime
+pillow
+numpy
+pytest
